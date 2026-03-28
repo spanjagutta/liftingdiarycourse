@@ -15,6 +15,10 @@ Lifting Diary Course — a Next.js 16 web application (React 19, TypeScript, Tai
 
 No test framework is configured yet.
 
+## Documentation
+
+**IMPORTANT**: Before generating any code, always check the `/docs` directory for relevant documentation files. These docs define patterns, conventions, and implementation details specific to this project. Code generated without consulting the relevant docs first may be inconsistent with the project's intended approach.
+
 ## Architecture
 
 - **App Router**: all routes live under `src/app/` using Next.js file-based routing

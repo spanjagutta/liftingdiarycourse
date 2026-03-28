@@ -10,7 +10,9 @@
       "mcp__neon__describe_table_schema",
       "mcp__neon__run_sql_transaction",
       "Bash(grep -r export.*Signed node_modules/@clerk/nextjs/dist/*.d.ts)",
-      "Bash(xargs grep:*)"
+      "Bash(xargs grep:*)",
+      "Bash(npx shadcn@latest add calendar popover card --yes)",
+      "Bash(npm run:*)"
     ]
   }
 }
