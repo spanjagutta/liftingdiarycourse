@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/Users/panjagsa/liftingdiarycourse/*.*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
