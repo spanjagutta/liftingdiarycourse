@@ -2,7 +2,15 @@
   "permissions": {
     "allow": [
       "Bash(ls -la /c/Users/panjagsa/liftingdiarycourse/*.*)",
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(npx drizzle-kit:*)",
+      "Bash(claude mcp:*)",
+      "mcp__neon__list_projects",
+      "mcp__neon__get_database_tables",
+      "mcp__neon__describe_table_schema",
+      "mcp__neon__run_sql_transaction",
+      "Bash(grep -r export.*Signed node_modules/@clerk/nextjs/dist/*.d.ts)",
+      "Bash(xargs grep:*)"
     ]
   }
 }
